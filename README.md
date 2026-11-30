@@ -1,5 +1,7 @@
 # Monolithic Equations — Canonical 102
 
+> **EP-002/004 correction (2026-11-30):** ME identifiers and formula text remain immutable source labels. The historical FieldSpace literal source/action mismatch and the lack of established equivalence among distinct historical EFMW equations must not be hidden by canonical numbering. The separate C1 candidate corrects specified variational defects; it does not establish all historical formulas as equivalent or physically valid. [Corrigendum](https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md).
+
 <!-- ENUMINOUS-UNIFIED-NAV:START -->
 ## Repository navigation
 
